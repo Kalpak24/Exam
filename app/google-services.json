@@ -1,0 +1,144 @@
+{
+  "project_info": {
+    "project_number": "266832917311",
+    "firebase_url": "https://recycle-view-2749a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "recycle-view-2749a",
+    "storage_bucket": "recycle-view-2749a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266832917311:android:90429425b7e2a658b3d98a",
+        "android_client_info": {
+          "package_name": "com.cpp.plantuser"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbfGY-Zd2T9Wf6pZorkgf23BnQwxlB5IU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266832917311:android:dd4616a9628a9be3b3d98a",
+        "android_client_info": {
+          "package_name": "com.example.appuser"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbfGY-Zd2T9Wf6pZorkgf23BnQwxlB5IU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266832917311:android:0b4f1608efaafffcb3d98a",
+        "android_client_info": {
+          "package_name": "com.example.dormnet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbfGY-Zd2T9Wf6pZorkgf23BnQwxlB5IU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266832917311:android:a9dff9c3e63f9857b3d98a",
+        "android_client_info": {
+          "package_name": "com.example.exam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbfGY-Zd2T9Wf6pZorkgf23BnQwxlB5IU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266832917311:android:3f7dce9fac0ca4d4b3d98a",
+        "android_client_info": {
+          "package_name": "com.example.onlineexamination"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbfGY-Zd2T9Wf6pZorkgf23BnQwxlB5IU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266832917311:android:115ba3e1953301acb3d98a",
+        "android_client_info": {
+          "package_name": "com.example.recycleview"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbfGY-Zd2T9Wf6pZorkgf23BnQwxlB5IU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266832917311:android:aac1d43f528b203eb3d98a",
+        "android_client_info": {
+          "package_name": "com.namah.doormatefinal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbfGY-Zd2T9Wf6pZorkgf23BnQwxlB5IU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
