@@ -16,10 +16,9 @@ import com.google.firebase.database.FirebaseDatabase;
 
 public class Add_Question_Activity extends AppCompatActivity {
 
-    EditText et_question,et_optionA,et_optionB,et_optionC,et_optionD,etcorrect_answer;
+    EditText et_question, et_optionA, et_optionB, et_optionC, et_optionD, etcorrect_answer;
     Button submit;
-
-    String subjectId = "subjectID1"; // Replace with actual subject ID
+    String subjectId;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -27,22 +26,29 @@ public class Add_Question_Activity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_add_question);
 
-        et_question=findViewById(R.id.et_question);
-       et_optionA=findViewById(R.id.et_optionA);
-        et_optionB=findViewById(R.id.et_optionB);
-        et_optionC=findViewById(R.id.et_optionC);
-        et_optionD=findViewById(R.id.et_optionD);
-        etcorrect_answer=findViewById(R.id.et_correct_answer);
+        // Handle window insets for EdgeToEdge
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+        });
 
-        submit=findViewById(R.id.btn_submit_question);
+        // Get subjectId from Intent
+        subjectId = getIntent().getStringExtra("subjectId");
+        if (subjectId == null) {
+            // Fallback for testing or if not provided
+            subjectId = "default_subject";
+        }
+
+        et_question = findViewById(R.id.et_question);
+        et_optionA = findViewById(R.id.et_optionA);
+        et_optionB = findViewById(R.id.et_optionB);
+        et_optionC = findViewById(R.id.et_optionC);
+        et_optionD = findViewById(R.id.et_optionD);
+        etcorrect_answer = findViewById(R.id.et_correct_answer);
+        submit = findViewById(R.id.btn_submit_question);
 
         submit.setOnClickListener(view -> saveQuestion());
-
-
-
-
-
-
     }
 
     private void saveQuestion() {
@@ -62,7 +68,7 @@ public class Add_Question_Activity extends AppCompatActivity {
         QuestionModel model = new QuestionModel(question, optionA, optionB, optionC, optionD, correctAnswer);
 
         DatabaseReference ref = FirebaseDatabase.getInstance().getReference("Questions").child(subjectId);
-        String questionId = ref.push().getKey(); // auto ID
+        String questionId = ref.push().getKey();
 
         if (questionId != null) {
             ref.child(questionId).setValue(model)
